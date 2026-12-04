@@ -1,0 +1,229 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-obsidian: #04060c;
+    --bg-midnight: #080d1a;
+    --blue-deep: #0b1e4e;
+    --blue-royal: #1d4ed8;
+    --blue-electric: #2563eb;
+    --blue-glow: #3b82f6;
+    --blue-ice: #93c5fd;
+  }
+
+  html {
+    background-color: #04060c;
+    color: #f1f5f9;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: #04060c;
+    overflow-x: clip;
+  }
+}
+
+.font-serif-display {
+  font-family: 'Instrument Serif', Georgia, serif;
+}
+
+.font-mono-tech {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Signature Blue + Black Gradients matching reference + user preference */
+.bg-hero-obsidian {
+  background:
+    radial-gradient(ellipse 75% 55% at 50% 18%, rgba(37, 99, 235, 0.28) 0%, rgba(15, 34, 84, 0.16) 42%, rgba(4, 6, 12, 0) 76%),
+    radial-gradient(circle at 82% 72%, rgba(29, 78, 216, 0.16) 0%, transparent 50%),
+    radial-gradient(circle at 18% 78%, rgba(59, 130, 246, 0.12) 0%, transparent 45%),
+    linear-gradient(180deg, #04060c 0%, #060b17 55%, #04060c 100%);
+}
+
+.bg-cobalt-showcase {
+  background:
+    radial-gradient(ellipse 80% 45% at 50% 10%, rgba(96, 165, 250, 0.5) 0%, rgba(37, 99, 235, 0.28) 38%, transparent 72%),
+    radial-gradient(circle at 20% 60%, rgba(29, 78, 216, 0.45) 0%, transparent 55%),
+    radial-gradient(circle at 82% 80%, rgba(56, 189, 248, 0.24) 0%, transparent 50%),
+    linear-gradient(180deg, #04060c 0%, #0d2463 14%, #1e46b8 42%, #2555d6 68%, #102a74 92%, #050914 100%);
+}
+
+.bg-contact-radiant {
+  background:
+    radial-gradient(ellipse 75% 60% at 50% 30%, rgba(96, 165, 250, 0.45) 0%, rgba(37, 99, 235, 0.34) 40%, rgba(11, 24, 64, 0.72) 76%),
+    linear-gradient(180deg, #050914 0%, #0e2870 28%, #1d4ed8 64%, #081333 100%);
+}
+
+.bg-orbital-core {
+  background:
+    radial-gradient(circle at 50% 50%, rgba(96, 165, 250, 0.92) 0%, rgba(37, 99, 235, 0.78) 28%, rgba(17, 45, 118, 0.46) 56%, rgba(4, 6, 12, 0) 76%);
+}
+
+.glass-pill {
+  background: rgba(7, 11, 23, 0.72);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(147, 197, 253, 0.16);
+  box-shadow: 0 12px 36px -12px rgba(0, 0, 0, 0.75), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.glass-card {
+  background: linear-gradient(155deg, rgba(13, 21, 43, 0.78) 0%, rgba(6, 10, 22, 0.88) 100%);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(96, 165, 250, 0.16);
+}
+
+.glass-input {
+  background: rgba(255, 255, 255, 0.11);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.glass-input:focus {
+  background: rgba(255, 255, 255, 0.16);
+  border-color: rgba(191, 219, 254, 0.65);
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.25);
+}
+
+/* 3D Perspective utilities */
+.perspective-1400 {
+  perspective: 1400px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+/* Subtle grid overlay for black tech-editorial depth */
+.bg-subtle-grid {
+  background-image:
+    linear-gradient(to right, rgba(96, 165, 250, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(96, 165, 250, 0.055) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Marquee strips for mobile showcase */
+@keyframes marquee-left {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes marquee-right {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-marquee-left {
+  animation: marquee-left 34s linear infinite;
+}
+
+.animate-marquee-right {
+  animation: marquee-right 38s linear infinite;
+}
+
+.animate-marquee-left:hover,
+.animate-marquee-right:hover {
+  animation-play-state: paused;
+}
+
+/* Orbital slow rotation */
+@keyframes slow-orbit {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-slow-orbit {
+  animation: slow-orbit 44s linear infinite;
+}
+
+.animate-slow-orbit-reverse {
+  animation: slow-orbit 44s linear infinite reverse;
+}
+
+/* Flowing blue-ice editorial shimmer for Hero italic headline */
+@keyframes text-shimmer {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.animate-text-shimmer {
+  background-size: 220% 220%;
+  animation: text-shimmer 5.5s ease-in-out infinite;
+}
+
+/* Gentle breathing planetary glow */
+@keyframes planet-pulse {
+  0%, 100% {
+    opacity: 0.45;
+    transform: translate(-50%, -50%) scale(1) rotate(-7deg);
+  }
+  50% {
+    opacity: 0.78;
+    transform: translate(-50%, -50%) scale(1.03) rotate(-6deg);
+  }
+}
+
+.animate-planet-ring {
+  animation: planet-pulse 7s ease-in-out infinite;
+}
+
+/* Custom sleek dark-blue scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #04060c;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #1d4ed8, #3b82f6);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #60a5fa;
+}
+
+/* Hide horizontal scrollbar on touch carousels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee-left,
+  .animate-marquee-right,
+  .animate-slow-orbit,
+  .animate-slow-orbit-reverse {
+    animation: none;
+  }
+}
