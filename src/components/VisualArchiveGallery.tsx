@@ -107,11 +107,6 @@ export const VisualArchiveGallery: React.FC<VisualArchiveGalleryProps> = ({
                 ? 'Semua Visual Portofolio'
                 : 'Complete Portfolio Visual Vault'}
             </h3>
-            <p className="text-xs sm:text-sm text-slate-300/85 max-w-2xl">
-              {lang === 'id'
-                ? `Seluruh ${VISUAL_ARCHIVE.length} aset visual asli dari PDF portofolio 2024–2026 & MPL ID S18 Surabaya — filter per brand dan klik gambar mana saja untuk zoom fullscreen.`
-                : `Every single one of ${VISUAL_ARCHIVE.length} real visual artworks from the 2024–2026 portfolio & MPL ID S18 Surabaya — filter by brand and click any artwork for fullscreen inspection.`}
-            </p>
           </div>
 
           <div className="inline-flex items-center gap-2 self-start lg:self-auto rounded-full bg-blue-600/20 border border-blue-400/35 px-4 py-2 text-xs font-mono-tech text-blue-200 shrink-0">
